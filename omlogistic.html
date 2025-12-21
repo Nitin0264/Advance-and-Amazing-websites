@@ -70,6 +70,7 @@
                 justify-content: space-between;
                  padding: 10px 40px;
                 background-color: white;
+                border: none;
             }
              .main-nav
             {
@@ -100,6 +101,11 @@
               align-items: center;
               justify-content: center;
 
+            }   
+
+            .div-icons
+            {
+                gap: 140px;
             }
             .div-video-footer
             {
@@ -125,21 +131,116 @@
             }
             .section-after-video
             {
-                height: 430px;
+                height: 700px;
                 width: 100%;
                 display: flex;
+                background-color: #f0fbf9;
+                position: relative;
+                z-index: 99;
+                    top: -327px;
+                    padding: 30px 0 0 0;
+            }
+
+            .button-after
+            {
+                height: 50px;
+                width: 150px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+                gap: 10px;
+                color: blue;
+               background-color: #f0fbf9;
             }
             .div-after-in1
             { 
             width: 100%;
             height: 100%;
-            padding: 0 20px;
+            padding: 20px 70px;
+            word-spacing: 7px;
+            letter-spacing: 1px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
             }
             .div-after-in2
             {
             width: 100%;
             height: 100%;
+            display: flex;
             }
+            
+            .div-section-1
+            {
+                display: flex;
+                flex-direction: column;
+                height: 42%;
+                width: 50%;
+            }
+            .div-section-2
+            {
+                margin-top: 60px;
+                display: flex;
+                flex-direction: column;
+                  height: 42%;
+                width: 50%;
+            }
+            .grid-1
+            {
+                display: flex;
+                flex-direction: column;
+                padding: 35px 20px;
+                gap: 10px;
+                border: none;
+                background-color: white;
+                margin: 20px 10px;
+                  /* overflow: hidden; */
+            }
+            /* .grid-1::before{
+
+                  content: ''; 
+                  height: 100%;
+                  width: 0;
+                  position:relative;
+                  top: 0;
+                  left: 0;
+                 z-index:0;
+                  transition: 3s ease-in ;
+                  background-color:orange;
+                
+
+            }
+            .grid-1:hover::before{
+                 width: 100%;
+        
+            }
+
+            .grid-1 span,
+            .grid-1 h6,
+            .grid-1 p{
+                position: relative;
+                z-index: 999;
+            } */
+
+            .grid-1::before{
+                content: "";
+                 background-color: white;
+                 position:relative;
+                 height: 100%;
+                 width: 0%;
+                 z-index: 
+                 ;
+            
+                }
+                .grid:hover::after{
+                    background-color: orangered;
+                    width: 100%;
+                    z-index: 999;
+
+                }
+       
+   
          </style>
     </head>
     <body>
@@ -362,30 +463,98 @@
                 </h4>
             </div>
             <div class="div-video-footer">
-                <a href="#track shippment"
-                    style="color:rgba(0, 0, 0, 0.445);">Track Shippment</a>
-                <a href="#track shippment" style="color:rgba(0, 0, 0, 0.418)">
-                    Branch Location</a>
-                <a href="#track shippment" style="color:rgba(0, 0, 0, 0.411)">
-                    Pickup Request</a>
-                <a href="#track shippment"
-                    style="color:rgba(0, 0, 0, 0.432)">Servicable Pincode</a>
+                <div class="div-icons">
+                    <span> <i class="fa-solid fa-igloo"></i> </span>
+                    <a href="#track shippment"
+                        style="color:rgba(0, 0, 0, 0.445);">Track Shippment</a>
+                </div>
 
+                <div class="div-icons">
+                    <span> <i class="fa-solid fa-location-dot"></i> </span>
+                    <a href="#track shippment"
+                        style="color:rgba(0, 0, 0, 0.418)">
+                        Branch Location</a>
+
+                </div>
+
+                <div class="div-icons">
+                    <span><i class="fa-solid fa-truck-fast"></i></span>
+                    <a href="#track shippment"
+                        style="color:rgba(0, 0, 0, 0.411)">
+                        Pickup Request</a>
+
+                </div>
+
+                <span><div class="div-icons"></span>
+                    <i class="fa-solid fa-globe"></i>
+                    <a href="#track shippment"
+                        style="color:rgba(0, 0, 0, 0.432)">Servicable
+                        Pincode</a>
+                </div>
             </div>
         </section>
 
-                <section class="section-after-video">
-                    <div class="div-after-in1">
-                      <h1>About us</h1>
-                      <p>Om Logistics Supply Chain (OLSCPL - a wholly owned subsidiary company of Om Logistics Ltd.), with more than three decades of expertise, proudly stands as the premier supply chain and logistics management company in India. We have meticulously developed a state-of-the-art infrastructure, committed to delivering unparalleled services to all our stakeholders. Our core philosophy: "Simplifying Your Business," drives us to provide exceptional solutions.</p>
-                        <p>We cater to large commercial enterprises as well as mid and small-scale businesses. Embark on a journey of innovation, reliability and excellence with our team at Om Logistics Supply Chain as we redefine the standards of the supply chain and logistics industry.</p>
-                       <p>Our progressive mindset generates trust through work, embodying our mantra, “YOU TRUST US, WE CARE.” Providing services for businesses of all sizes, our team meets every need with a modern approach, ensuring things keep moving smoothly under our expertise.</p>
-                        <Button class="button-after">Read More</Button>
+        <section class="section-after-video">
+            <div class="div-after-in1">
+                <h1>About us</h1>
+                <p>Om Logistics Supply Chain (OLSCPL - a wholly owned subsidiary
+                    company of Om Logistics Ltd.), with more than three decades
+                    of expertise, proudly stands as the premier supply chain and
+                    logistics management company in India. We have meticulously
+                    developed a state-of-the-art infrastructure, committed to
+                    delivering unparalleled services to all our stakeholders.
+                    Our core philosophy: "Simplifying Your Business," drives us
+                    to provide exceptional solutions.</p>
+                <p>We cater to large commercial enterprises as well as mid and
+                    small-scale businesses. Embark on a journey of innovation,
+                    reliability and excellence with our team at Om Logistics
+                    Supply Chain as we redefine the standards of the supply
+                    chain and logistics industry.</p>
+                <p>Our progressive mindset generates trust through work,
+                    embodying our mantra, “YOU TRUST US, WE CARE.” Providing
+                    services for businesses of all sizes, our team meets every
+                    need with a modern approach, ensuring things keep moving
+                    smoothly under our expertise.</p>
+                <button class="button-after">Read More <span><i
+                            class="fa-solid fa-arrow-right-long"></i></span></button>
+            </div>
+            <div class="div-after-in2">
+                <div class="div-section-1">
+                    <div class="grid-1">
+                        <span><i class="fa-solid fa-box-open"></i></span>
+                        <h6>END-TO-END SOLUTIONS</h6>
+                        <p>Providing a complete suite of logistics services,
+                            ensuring seamless supply chain operations from the
+                            first mile to the last mile.</p>
                     </div>
-                    <div class="div-after-in2">
-                        hello
+                    <div class="grid-1">
+                        <span><i class="fa-solid fa-route"></i></span>
+                        <h6> CUSTOMER-CENTRIC APPROACH</h6>
+                        <p>With a legacy of excellence and innovation, driving
+                            business growth with customized solutions,
+                            efficiency and reliability.</p>
                     </div>
-                </section>
+                </div>
+
+                <div class="div-section-2">
+                    <div class="grid-1">
+                        <span><i class="fa-solid fa-globe"></i></span>
+                        <h6>NATIONWIDE CONNECTIVITY</h6>
+                        <p>With an extensive network across India, ensuring
+                            efficient transportation and distribution, even in
+                            remote locations.</p>
+
+                    </div>
+                    <div class="grid-1">
+                        <span><i class="fa-sharp fa-solid fa-leaf"></i></span>
+                        <h6>GREEN INITIATIVES</h6>
+                        <p>A strong focus on eco-friendly initiatives to curb
+                            carbon emissions and promoting sustainable
+                            practices.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
         <script
             src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
